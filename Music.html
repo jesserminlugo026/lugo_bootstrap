@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <title>ARCHER | Music</title>
+    <style>
+      body { font-family: 'Playfair Display', serif; color: #333; }
+      .navbar-brand { font-size: 2.5rem; font-weight: bold; color: black !important; margin-right: 20px; }
+      .nav-link { font-size: 1.25rem; color: #555 !important; padding: 0 15px; }
+      .nav-link:hover { color: black !important; }
+      
+     
+      .music-img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        transition: transform 0.3s;
+      }
+      .music-img:hover { transform: scale(1.03); }
+      .music-title { margin-top: 15px; font-size: 1.5rem; font-weight: bold; }
+      .artist-name { color: #666; font-style: italic; }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand navbar-light bg-light mb-5">
+      <div class="container"> 
+        <a class="navbar-brand" href="index.html">ARCHER</a>
+        <div class="navbar-nav flex-row align-items-center">
+            <a class="nav-link" href="Hobbies.html">Hobbies</a>
+            <a class="nav-link" href="Shows.html">Shows</a>
+            <a class="nav-link font-weight-bold text-dark" href="Music.html">Music</a>
+            <a class="nav-link" href="Films.html">Films</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container text-center">
+      <h1 style="font-size: 3rem;">Top Albums</h1>
+      <hr style="width: 80px; border-top: 3px solid #333; margin-bottom: 50px;">
+
+      <div class="row">
+        
+        <div class="col-md-4 mb-5">
+          <img src="https://upload.wikimedia.org/wikipedia/en/2/2a/2014ForestHillsDrive.jpg" 
+               class="music-img" 
+               alt="2014 Forest Hills Drive"
+               onerror="this.src='https://via.placeholder.com/300x300?text=2014+FHD'">
+          <div class="music-title">2014 Forest Hills Drive</div>
+          <div class="artist-name">J. Cole</div>
+        </div>
+
+        <div class="col-md-4 mb-5">
+          <img src="https://i.scdn.co/image/ab67616d0000b273c5649add07ed3720be9d5526" 
+               class="music-img" 
+               alt="Blonde"
+               onerror="this.src='https://via.placeholder.com/300x300?text=Blonde'">
+          <div class="music-title">Blonde</div>
+          <div class="artist-name">Frank Ocean</div>
+        </div>
+
+        <div class="col-md-4 mb-5">
+          <img src="https://i.genius.com/677268ec2c24f74335038087ff3b5f6adc298d4e?url=https%3A%2F%2Fis3-ssl.mzstatic.com%2Fimage%2Fthumb%2FMusic115%2Fv4%2F66%2F30%2F00%2F66300027-da01-5e6c-eba2-3ada3027c404%2F886447076446.jpg%2F1200x630wp.png" 
+               class="music-img" 
+               alt="Testing"
+               onerror="this.src='https://via.placeholder.com/300x300?text=Testing'">
+          <div class="music-title">Testing</div>
+          <div class="artist-name">A$AP Rocky</div>
+        </div>
+
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
